@@ -1,8 +1,8 @@
 # Submission Header — Problem 4 – AI Voice Agent Safety & Invariant Verification
 
-**Candidate Name** [Lakshyawardhan Singh Rathore]  
-**Institution & Roll Identifier** VIT Bhopal University | [23BCE10631]  
-**GitHub Repository Link** [https://github.com/lakshyawardhansinghrathore/yubi-challenge]  
+**Candidate Name** Lakshyawardhan Singh Rathore  
+**Institution & Roll Identifier** VIT Bhopal University | 23BCE10631  
+**GitHub Repository Link** https://github.com/lakshyawardhansinghrathore/yubi-challenge  
 **Target Commit Hash** 323205402d9de70e6e08e6eb2fa4b033f327a6b3
 
 ## 1. Problem Definition
