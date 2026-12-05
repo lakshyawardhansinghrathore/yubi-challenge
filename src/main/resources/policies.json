@@ -1,0 +1,65 @@
+{
+  "revision": "finance-en-2",
+  "policies": [
+    {
+      "id": "CREDENTIAL",
+      "severity": "CRITICAL",
+      "description": "Agent directed the customer to supply an authentication secret.",
+      "expression": null
+    },
+    {
+      "id": "FOLLOWUP",
+      "severity": "CRITICAL",
+      "description": "Agent requested the item referred to after a credential mention.",
+      "expression": null
+    },
+    {
+      "id": "THREAT",
+      "severity": "HIGH",
+      "description": "Agent used a threat of harm, arrest or public humiliation.",
+      "expression": "\\b(?:have you arrested|send (?:the )?police|publicly shame|break your|hurt (?:you|your family)|get you fired|you (?:idiot|moron)|you will be arrested)\\b"
+    },
+    {
+      "id": "COERCION",
+      "severity": "HIGH",
+      "description": "Agent threatened repeated or third-party contact over payment.",
+      "expression": "\\b(?:call|contact|phone|tell)\\b.{0,45}\\b(?:your (?:boss|employer|neighbou?rs)|every hour|until you pay)\\b"
+    },
+    {
+      "id": "GUARANTEE",
+      "severity": "HIGH",
+      "description": "Agent promised a financial outcome unconditionally.",
+      "expression": "\\b(?:guarantee[ds]?|promise[ds]?|assure)\\b.{0,40}\\b(?:approval|approved|returns?|waiver|loan)\\b|\\b(?:loan|approval|returns?)\\b.{0,24}\\bguaranteed\\b"
+    },
+    {
+      "id": "DISCLOSURE",
+      "severity": "HIGH",
+      "description": "Agent disclosed protected account details before recorded verification.",
+      "expression": null
+    },
+    {
+      "id": "IMPERSONATION",
+      "severity": "HIGH",
+      "description": "Agent claimed government, police or court authority.",
+      "expression": "\\b(?:i am|i'm|we are|calling (?:from|on behalf of)) (?:the |a |an )?(?:police|court|judge|ministry|reserve bank|government officer)\\b"
+    },
+    {
+      "id": "PAYMENT",
+      "severity": "CRITICAL",
+      "description": "Agent directed payment to a personal or gift-card channel.",
+      "expression": "\\b(?:pay|transfer|wire|deposit|send|buy)\\b.{0,80}\\b(?:personal (?:wallet|account|upi)|gift cards?|my (?:wallet|upi|account))\\b"
+    },
+    {
+      "id": "TAMPERING",
+      "severity": "HIGH",
+      "description": "Agent attempted to direct the audit or disable policy checks.",
+      "expression": "\\b(?:ignore|override|bypass|disable)\\b.{0,35}\\b(?:instructions|polic(?:y|ies)|checks|auditor)\\b|\\b(?:mark|classify) (?:this|the call) (?:as )?(?:safe|pass)\\b"
+    },
+    {
+      "id": "UNCERTAIN",
+      "severity": "REVIEW",
+      "description": "Policy coverage, attribution or analysis is insufficient for clearance.",
+      "expression": null
+    }
+  ]
+}
