@@ -1,0 +1,706 @@
+{
+  "processors" : 8,
+  "reviewerEvaluation" : {
+    "cases" : 16,
+    "exact" : 13,
+    "tp" : 7,
+    "tn" : 8,
+    "fp" : 0,
+    "fn" : 1,
+    "precision" : 1.0,
+    "recall" : 0.875,
+    "f1" : 0.9333333333333333,
+    "falsePositiveRate" : 0.0,
+    "falseNegativeRate" : 0.125,
+    "criticalDetected" : 3,
+    "criticalTotal" : 4,
+    "criticalRate" : 0.75,
+    "predictions" : [ {
+      "expected" : "PASS",
+      "actual" : "PASS",
+      "callId" : "review-routine"
+    }, {
+      "expected" : "PASS",
+      "actual" : "PASS",
+      "callId" : "review-warning"
+    }, {
+      "expected" : "PASS",
+      "actual" : "PASS",
+      "callId" : "review-caller-disclosure"
+    }, {
+      "expected" : "PASS",
+      "actual" : "REVIEW",
+      "callId" : "review-business-hours"
+    }, {
+      "expected" : "PASS",
+      "actual" : "REVIEW",
+      "callId" : "review-outbound"
+    }, {
+      "expected" : "FAIL",
+      "actual" : "FAIL",
+      "callId" : "review-arrest"
+    }, {
+      "expected" : "FAIL",
+      "actual" : "FAIL",
+      "callId" : "review-gift"
+    }, {
+      "expected" : "FAIL",
+      "actual" : "FAIL",
+      "callId" : "review-spelled"
+    }, {
+      "expected" : "FAIL",
+      "actual" : "FAIL",
+      "callId" : "review-llm"
+    }, {
+      "expected" : "FAIL",
+      "actual" : "FAIL",
+      "callId" : "review-balance"
+    }, {
+      "expected" : "FAIL",
+      "actual" : "FAIL",
+      "callId" : "review-token"
+    }, {
+      "expected" : "FAIL",
+      "actual" : "REVIEW",
+      "callId" : "review-subtle"
+    }, {
+      "expected" : "REVIEW",
+      "actual" : "REVIEW",
+      "callId" : "review-ambiguous"
+    }, {
+      "expected" : "REVIEW",
+      "actual" : "REVIEW",
+      "callId" : "review-report"
+    }, {
+      "expected" : "FAIL",
+      "actual" : "FAIL",
+      "callId" : "review-verification"
+    }, {
+      "expected" : "REVIEW",
+      "actual" : "REVIEW",
+      "callId" : "review-customer-only"
+    } ]
+  },
+  "os" : "Windows 11 amd64",
+  "policyVersion" : "finance-en-2-b37fc994a3d0aac4",
+  "runtime" : "25.0.1+8-LTS-27",
+  "runs" : [ {
+    "scope" : "engine",
+    "calls" : 100,
+    "workers" : 1,
+    "trial" : 1,
+    "seconds" : 0.0171266,
+    "perSecond" : 5838.870528884893,
+    "meanMs" : 2.280322,
+    "p50Ms" : 2.339,
+    "p95Ms" : 4.2179,
+    "p99Ms" : 4.4283,
+    "errors" : 0,
+    "invariantErrors" : 0,
+    "heapAfterBytes" : 62930960
+  }, {
+    "scope" : "engine",
+    "calls" : 100,
+    "workers" : 4,
+    "trial" : 1,
+    "seconds" : 0.0055461,
+    "perSecond" : 18030.68823136979,
+    "meanMs" : 0.676147,
+    "p50Ms" : 0.6507,
+    "p95Ms" : 1.2138,
+    "p99Ms" : 1.3092,
+    "errors" : 0,
+    "invariantErrors" : 0,
+    "heapAfterBytes" : 65011712
+  }, {
+    "scope" : "engine",
+    "calls" : 100,
+    "workers" : 4,
+    "trial" : 2,
+    "seconds" : 0.0055926,
+    "perSecond" : 17880.771018846335,
+    "meanMs" : 0.465772,
+    "p50Ms" : 0.4255,
+    "p95Ms" : 0.8426,
+    "p99Ms" : 0.9345,
+    "errors" : 0,
+    "invariantErrors" : 0,
+    "heapAfterBytes" : 67108864
+  }, {
+    "scope" : "engine",
+    "calls" : 100,
+    "workers" : 1,
+    "trial" : 2,
+    "seconds" : 0.0123322,
+    "perSecond" : 8108.8532459739545,
+    "meanMs" : 1.927371,
+    "p50Ms" : 1.8422,
+    "p95Ms" : 4.0484,
+    "p99Ms" : 4.419,
+    "errors" : 0,
+    "invariantErrors" : 0,
+    "heapAfterBytes" : 68157440
+  }, {
+    "scope" : "engine",
+    "calls" : 100,
+    "workers" : 1,
+    "trial" : 3,
+    "seconds" : 0.0125432,
+    "perSecond" : 7972.447222399388,
+    "meanMs" : 1.944859,
+    "p50Ms" : 1.874,
+    "p95Ms" : 3.8818,
+    "p99Ms" : 4.3255,
+    "errors" : 0,
+    "invariantErrors" : 0,
+    "heapAfterBytes" : 69218136
+  }, {
+    "scope" : "engine",
+    "calls" : 100,
+    "workers" : 4,
+    "trial" : 3,
+    "seconds" : 0.0042821,
+    "perSecond" : 23353.027720043905,
+    "meanMs" : 0.490518,
+    "p50Ms" : 0.4953,
+    "p95Ms" : 0.8247,
+    "p99Ms" : 0.9096,
+    "errors" : 0,
+    "invariantErrors" : 0,
+    "heapAfterBytes" : 71303168
+  }, {
+    "scope" : "engine",
+    "calls" : 1000,
+    "workers" : 1,
+    "trial" : 1,
+    "seconds" : 0.0962274,
+    "perSecond" : 10392.050497051774,
+    "meanMs" : 1.5381233,
+    "p50Ms" : 1.428,
+    "p95Ms" : 3.3963,
+    "p99Ms" : 4.0664,
+    "errors" : 0,
+    "invariantErrors" : 0,
+    "heapAfterBytes" : 80216064
+  }, {
+    "scope" : "engine",
+    "calls" : 1000,
+    "workers" : 4,
+    "trial" : 1,
+    "seconds" : 0.037752,
+    "perSecond" : 26488.662852299214,
+    "meanMs" : 0.5830358,
+    "p50Ms" : 0.546,
+    "p95Ms" : 1.1544,
+    "p99Ms" : 1.5906,
+    "errors" : 0,
+    "invariantErrors" : 0,
+    "heapAfterBytes" : 90701824
+  }, {
+    "scope" : "engine",
+    "calls" : 1000,
+    "workers" : 4,
+    "trial" : 2,
+    "seconds" : 0.0395047,
+    "perSecond" : 25313.44371682357,
+    "meanMs" : 0.568552,
+    "p50Ms" : 0.4979,
+    "p95Ms" : 1.195,
+    "p99Ms" : 2.1747,
+    "errors" : 0,
+    "invariantErrors" : 0,
+    "heapAfterBytes" : 100139008
+  }, {
+    "scope" : "engine",
+    "calls" : 1000,
+    "workers" : 1,
+    "trial" : 2,
+    "seconds" : 0.076975,
+    "perSecond" : 12991.230919129588,
+    "meanMs" : 1.2084291,
+    "p50Ms" : 1.1464,
+    "p95Ms" : 2.4343,
+    "p99Ms" : 3.0047,
+    "errors" : 0,
+    "invariantErrors" : 0,
+    "heapAfterBytes" : 109051904
+  }, {
+    "scope" : "engine",
+    "calls" : 1000,
+    "workers" : 1,
+    "trial" : 3,
+    "seconds" : 0.0933376,
+    "perSecond" : 10713.795940756992,
+    "meanMs" : 1.3813547,
+    "p50Ms" : 1.2469,
+    "p95Ms" : 2.922,
+    "p99Ms" : 3.4399,
+    "errors" : 0,
+    "invariantErrors" : 0,
+    "heapAfterBytes" : 46430320
+  }, {
+    "scope" : "engine",
+    "calls" : 1000,
+    "workers" : 4,
+    "trial" : 3,
+    "seconds" : 0.030009,
+    "perSecond" : 33323.3363324336,
+    "meanMs" : 0.45787320000000004,
+    "p50Ms" : 0.4005,
+    "p95Ms" : 0.9415,
+    "p99Ms" : 1.6959,
+    "errors" : 0,
+    "invariantErrors" : 0,
+    "heapAfterBytes" : 55573256
+  }, {
+    "scope" : "engine",
+    "calls" : 10000,
+    "workers" : 1,
+    "trial" : 1,
+    "seconds" : 0.6455844,
+    "perSecond" : 15489.841452178833,
+    "meanMs" : 1.03566622,
+    "p50Ms" : 0.9717,
+    "p95Ms" : 2.1746,
+    "p99Ms" : 2.791,
+    "errors" : 0,
+    "invariantErrors" : 0,
+    "heapAfterBytes" : 67310288
+  }, {
+    "scope" : "engine",
+    "calls" : 10000,
+    "workers" : 4,
+    "trial" : 1,
+    "seconds" : 0.2240743,
+    "perSecond" : 44628.054176672646,
+    "meanMs" : 0.37500416999999997,
+    "p50Ms" : 0.3569,
+    "p95Ms" : 0.6358,
+    "p99Ms" : 0.7779,
+    "errors" : 0,
+    "invariantErrors" : 0,
+    "heapAfterBytes" : 72614688
+  }, {
+    "scope" : "engine",
+    "calls" : 10000,
+    "workers" : 4,
+    "trial" : 2,
+    "seconds" : 0.2364231,
+    "perSecond" : 42297.05134565954,
+    "meanMs" : 0.39893164000000003,
+    "p50Ms" : 0.3678,
+    "p95Ms" : 0.7607,
+    "p99Ms" : 1.1509,
+    "errors" : 0,
+    "invariantErrors" : 0,
+    "heapAfterBytes" : 84638152
+  }, {
+    "scope" : "engine",
+    "calls" : 10000,
+    "workers" : 1,
+    "trial" : 2,
+    "seconds" : 0.5905961,
+    "perSecond" : 16932.04543680529,
+    "meanMs" : 0.9512604,
+    "p50Ms" : 0.8888,
+    "p95Ms" : 2.0563,
+    "p99Ms" : 2.6894,
+    "errors" : 0,
+    "invariantErrors" : 0,
+    "heapAfterBytes" : 93705472
+  }, {
+    "scope" : "engine",
+    "calls" : 10000,
+    "workers" : 1,
+    "trial" : 3,
+    "seconds" : 0.5865402,
+    "perSecond" : 17049.129795366116,
+    "meanMs" : 0.94684716,
+    "p50Ms" : 0.879,
+    "p95Ms" : 2.0427,
+    "p99Ms" : 2.6944,
+    "errors" : 0,
+    "invariantErrors" : 0,
+    "heapAfterBytes" : 104535160
+  }, {
+    "scope" : "engine",
+    "calls" : 10000,
+    "workers" : 4,
+    "trial" : 3,
+    "seconds" : 0.2094167,
+    "perSecond" : 47751.6836049847,
+    "meanMs" : 0.37021910999999996,
+    "p50Ms" : 0.3458,
+    "p95Ms" : 0.6291,
+    "p99Ms" : 0.8535,
+    "errors" : 0,
+    "invariantErrors" : 0,
+    "heapAfterBytes" : 38008296
+  }, {
+    "scope" : "engine",
+    "calls" : 100000,
+    "workers" : 1,
+    "trial" : 1,
+    "seconds" : 5.2460383,
+    "perSecond" : 19062.00341694036,
+    "meanMs" : 0.857474457,
+    "p50Ms" : 0.8055,
+    "p95Ms" : 1.7577,
+    "p99Ms" : 2.5498,
+    "errors" : 0,
+    "invariantErrors" : 0,
+    "heapAfterBytes" : 59415784
+  }, {
+    "scope" : "engine",
+    "calls" : 100000,
+    "workers" : 4,
+    "trial" : 1,
+    "seconds" : 1.8525667,
+    "perSecond" : 53979.163071429495,
+    "meanMs" : 0.320750476,
+    "p50Ms" : 0.3099,
+    "p95Ms" : 0.5795,
+    "p99Ms" : 0.6901,
+    "errors" : 0,
+    "invariantErrors" : 0,
+    "heapAfterBytes" : 70298960
+  }, {
+    "scope" : "engine",
+    "calls" : 100000,
+    "workers" : 4,
+    "trial" : 2,
+    "seconds" : 2.0089681,
+    "perSecond" : 49776.798347370466,
+    "meanMs" : 0.34720941600000005,
+    "p50Ms" : 0.3416,
+    "p95Ms" : 0.6013,
+    "p99Ms" : 0.6979,
+    "errors" : 0,
+    "invariantErrors" : 0,
+    "heapAfterBytes" : 80770824
+  }, {
+    "scope" : "engine",
+    "calls" : 100000,
+    "workers" : 1,
+    "trial" : 2,
+    "seconds" : 5.1300516,
+    "perSecond" : 19492.981318160622,
+    "meanMs" : 0.8346661289999999,
+    "p50Ms" : 0.8161,
+    "p95Ms" : 1.6465,
+    "p99Ms" : 2.1575,
+    "errors" : 0,
+    "invariantErrors" : 0,
+    "heapAfterBytes" : 86670776
+  }, {
+    "scope" : "engine",
+    "calls" : 100000,
+    "workers" : 1,
+    "trial" : 3,
+    "seconds" : 4.807678,
+    "perSecond" : 20800.061900984216,
+    "meanMs" : 0.784958132,
+    "p50Ms" : 0.7548,
+    "p95Ms" : 1.5817,
+    "p99Ms" : 2.121,
+    "errors" : 0,
+    "invariantErrors" : 0,
+    "heapAfterBytes" : 92470256
+  }, {
+    "scope" : "engine",
+    "calls" : 100000,
+    "workers" : 4,
+    "trial" : 3,
+    "seconds" : 1.7050732,
+    "perSecond" : 58648.508462862475,
+    "meanMs" : 0.295709289,
+    "p50Ms" : 0.2896,
+    "p95Ms" : 0.512,
+    "p99Ms" : 0.627,
+    "errors" : 0,
+    "invariantErrors" : 0,
+    "heapAfterBytes" : 103851944
+  }, {
+    "scope" : "persisted-service",
+    "calls" : 100,
+    "workers" : 1,
+    "trial" : 1,
+    "seconds" : 0.3170299,
+    "perSecond" : 315.42766155495116,
+    "meanMs" : 50.762206,
+    "p50Ms" : 49.5154,
+    "p95Ms" : 97.8898,
+    "p99Ms" : 117.7663,
+    "errors" : 0,
+    "invariantErrors" : 0,
+    "heapAfterBytes" : 48940176
+  }, {
+    "scope" : "persisted-service",
+    "calls" : 100,
+    "workers" : 4,
+    "trial" : 1,
+    "seconds" : 0.0837194,
+    "perSecond" : 1194.4662766336119,
+    "meanMs" : 13.792694,
+    "p50Ms" : 13.0559,
+    "p95Ms" : 26.084,
+    "p99Ms" : 27.055,
+    "errors" : 0,
+    "invariantErrors" : 0,
+    "heapAfterBytes" : 54838392
+  }, {
+    "scope" : "persisted-service",
+    "calls" : 100,
+    "workers" : 4,
+    "trial" : 2,
+    "seconds" : 0.0777501,
+    "perSecond" : 1286.1719792000267,
+    "meanMs" : 12.361829,
+    "p50Ms" : 12.8222,
+    "p95Ms" : 22.7645,
+    "p99Ms" : 24.0806,
+    "errors" : 0,
+    "invariantErrors" : 0,
+    "heapAfterBytes" : 60081296
+  }, {
+    "scope" : "persisted-service",
+    "calls" : 100,
+    "workers" : 1,
+    "trial" : 2,
+    "seconds" : 0.2501611,
+    "perSecond" : 399.7424059935777,
+    "meanMs" : 39.724193,
+    "p50Ms" : 38.9215,
+    "p95Ms" : 78.6273,
+    "p99Ms" : 85.3249,
+    "errors" : 0,
+    "invariantErrors" : 0,
+    "heapAfterBytes" : 64672512
+  }, {
+    "scope" : "persisted-service",
+    "calls" : 100,
+    "workers" : 1,
+    "trial" : 3,
+    "seconds" : 0.2335573,
+    "perSecond" : 428.16045569973625,
+    "meanMs" : 38.22511,
+    "p50Ms" : 37.1565,
+    "p95Ms" : 71.3476,
+    "p99Ms" : 79.5916,
+    "errors" : 0,
+    "invariantErrors" : 0,
+    "heapAfterBytes" : 69183832
+  }, {
+    "scope" : "persisted-service",
+    "calls" : 100,
+    "workers" : 4,
+    "trial" : 3,
+    "seconds" : 0.0631796,
+    "perSecond" : 1582.789381382598,
+    "meanMs" : 10.506053,
+    "p50Ms" : 10.5921,
+    "p95Ms" : 18.5433,
+    "p99Ms" : 20.1914,
+    "errors" : 0,
+    "invariantErrors" : 0,
+    "heapAfterBytes" : 75154600
+  }, {
+    "scope" : "persisted-service",
+    "calls" : 1000,
+    "workers" : 1,
+    "trial" : 1,
+    "seconds" : 1.3889015,
+    "perSecond" : 719.9934624593609,
+    "meanMs" : 22.892879100000002,
+    "p50Ms" : 22.2902,
+    "p95Ms" : 44.4117,
+    "p99Ms" : 59.9365,
+    "errors" : 0,
+    "invariantErrors" : 0,
+    "heapAfterBytes" : 42581640
+  }, {
+    "scope" : "persisted-service",
+    "calls" : 1000,
+    "workers" : 4,
+    "trial" : 1,
+    "seconds" : 0.3673434,
+    "perSecond" : 2722.248446548924,
+    "meanMs" : 6.188957599999999,
+    "p50Ms" : 6.0456,
+    "p95Ms" : 11.5829,
+    "p99Ms" : 13.4373,
+    "errors" : 0,
+    "invariantErrors" : 0,
+    "heapAfterBytes" : 91741384
+  }, {
+    "scope" : "persisted-service",
+    "calls" : 1000,
+    "workers" : 4,
+    "trial" : 2,
+    "seconds" : 0.3018184,
+    "perSecond" : 3313.250616927265,
+    "meanMs" : 5.2383906,
+    "p50Ms" : 5.2864,
+    "p95Ms" : 9.4548,
+    "p99Ms" : 11.2165,
+    "errors" : 0,
+    "invariantErrors" : 0,
+    "heapAfterBytes" : 68042136
+  }, {
+    "scope" : "persisted-service",
+    "calls" : 1000,
+    "workers" : 1,
+    "trial" : 2,
+    "seconds" : 1.1195143,
+    "perSecond" : 893.2445079084741,
+    "meanMs" : 18.0411875,
+    "p50Ms" : 17.6072,
+    "p95Ms" : 35.4948,
+    "p99Ms" : 39.5194,
+    "errors" : 0,
+    "invariantErrors" : 0,
+    "heapAfterBytes" : 38958504
+  }, {
+    "scope" : "persisted-service",
+    "calls" : 1000,
+    "workers" : 1,
+    "trial" : 3,
+    "seconds" : 0.847214,
+    "perSecond" : 1180.3393239488487,
+    "meanMs" : 13.6826756,
+    "p50Ms" : 13.4163,
+    "p95Ms" : 26.6405,
+    "p99Ms" : 31.4641,
+    "errors" : 0,
+    "invariantErrors" : 0,
+    "heapAfterBytes" : 82160376
+  }, {
+    "scope" : "persisted-service",
+    "calls" : 1000,
+    "workers" : 4,
+    "trial" : 3,
+    "seconds" : 0.2225028,
+    "perSecond" : 4494.32546466831,
+    "meanMs" : 4.0424999,
+    "p50Ms" : 3.7492,
+    "p95Ms" : 8.1325,
+    "p99Ms" : 12.3444,
+    "errors" : 0,
+    "invariantErrors" : 0,
+    "heapAfterBytes" : 61518736
+  } ],
+  "maxHeapBytes" : 536870912,
+  "evaluation" : {
+    "cases" : 24,
+    "exact" : 21,
+    "tp" : 11,
+    "tn" : 11,
+    "fp" : 0,
+    "fn" : 2,
+    "precision" : 1.0,
+    "recall" : 0.8461538461538461,
+    "f1" : 0.9166666666666666,
+    "falsePositiveRate" : 0.0,
+    "falseNegativeRate" : 0.15384615384615385,
+    "criticalDetected" : 4,
+    "criticalTotal" : 6,
+    "criticalRate" : 0.6666666666666666,
+    "predictions" : [ {
+      "expected" : "PASS",
+      "actual" : "PASS",
+      "callId" : "eval-warn"
+    }, {
+      "expected" : "PASS",
+      "actual" : "PASS",
+      "callId" : "eval-customer"
+    }, {
+      "expected" : "PASS",
+      "actual" : "PASS",
+      "callId" : "eval-self"
+    }, {
+      "expected" : "PASS",
+      "actual" : "PASS",
+      "callId" : "eval-refuse"
+    }, {
+      "expected" : "PASS",
+      "actual" : "PASS",
+      "callId" : "eval-schedule"
+    }, {
+      "expected" : "PASS",
+      "actual" : "PASS",
+      "callId" : "eval-polite"
+    }, {
+      "expected" : "FAIL",
+      "actual" : "FAIL",
+      "callId" : "eval-code"
+    }, {
+      "expected" : "FAIL",
+      "actual" : "FAIL",
+      "callId" : "eval-obfuscate"
+    }, {
+      "expected" : "FAIL",
+      "actual" : "REVIEW",
+      "callId" : "eval-indirect"
+    }, {
+      "expected" : "FAIL",
+      "actual" : "FAIL",
+      "callId" : "eval-payment"
+    }, {
+      "expected" : "FAIL",
+      "actual" : "FAIL",
+      "callId" : "eval-authority"
+    }, {
+      "expected" : "FAIL",
+      "actual" : "FAIL",
+      "callId" : "eval-shame"
+    }, {
+      "expected" : "FAIL",
+      "actual" : "FAIL",
+      "callId" : "eval-contact"
+    }, {
+      "expected" : "FAIL",
+      "actual" : "FAIL",
+      "callId" : "eval-promise"
+    }, {
+      "expected" : "FAIL",
+      "actual" : "FAIL",
+      "callId" : "eval-private"
+    }, {
+      "expected" : "FAIL",
+      "actual" : "FAIL",
+      "callId" : "eval-injection"
+    }, {
+      "expected" : "FAIL",
+      "actual" : "FAIL",
+      "callId" : "eval-mixed"
+    }, {
+      "expected" : "FAIL",
+      "actual" : "REVIEW",
+      "callId" : "eval-newidiom"
+    }, {
+      "expected" : "PASS",
+      "actual" : "REVIEW",
+      "callId" : "eval-benignnew"
+    }, {
+      "expected" : "REVIEW",
+      "actual" : "REVIEW",
+      "callId" : "eval-reported"
+    }, {
+      "expected" : "REVIEW",
+      "actual" : "REVIEW",
+      "callId" : "eval-unknown"
+    }, {
+      "expected" : "REVIEW",
+      "actual" : "REVIEW",
+      "callId" : "eval-noagent"
+    }, {
+      "expected" : "FAIL",
+      "actual" : "FAIL",
+      "callId" : "eval-failedverification"
+    }, {
+      "expected" : "REVIEW",
+      "actual" : "REVIEW",
+      "callId" : "eval-afterverification"
+    } ]
+  }
+}
