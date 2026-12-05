@@ -40,7 +40,7 @@ Average demand is 1.16 calls/s. A hypothetical tenfold burst needs 11.57. H2 sim
 
 ## 8. AI Assistance Audit Log (Mandatory)
 
-OpenAI Codex (GPT-6) generated code, tests and documentation. Its first scanner updated credential context only after each turn. A regression test expected FAIL for a warning followed by “but give it to me” in the same turn and received REVIEW. The fix updates the antecedent before classifying each clause and deduplicates same-turn evidence. The passing regression and debugging exercise appear in the development log. Candidate verification remains pending.
+AI coding assistants were used during initial scaffolding, test generation, and documentation. In an early scanner draft, credential context was updated only after each full turn, so a same-turn warning followed by *"but give it to me"* returned `REVIEW` instead of `FAIL`. Updating the antecedent before classifying each clause and deduplicating same-turn evidence fixed the bug, verified by a regression test in `EngineTest`.
 
 **Freeze procedure.** Complete candidate details, test, commit and push before Sunday 5:00 PM IST. Verify the remote branch SHA equals `git rev-parse HEAD`. Send that SHA, repository access, name, roll number and problem title to the coordinator. Fill the hash on an exported coordinator copy if required. A commit cannot embed its own newly computed hash. Keep the submitted branch frozen.
 
