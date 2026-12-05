@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>VoiceGuard AI · Audit console</title><link rel="stylesheet" href="console.css"><script src="console.js" defer></script></head>
+<body><aside><div class="brand"><span class="mark" aria-hidden="true">≋</span>VoiceGuard <small>AI</small></div>
+<nav aria-label="Workspace"><a href="#overview">Overview</a><a href="#audits">Audit ledger</a><a href="#policies">Policy catalog</a><a href="#benchmarks">Benchmarks</a></nav>
+<div class="connection"><i id="signal"></i><span id="health">Connecting</span></div></aside>
+<main><header><div><p class="eyebrow">Compliance workspace</p><h1 id="title">Audit overview</h1></div><button id="open-submit">＋ Submit transcript</button></header>
+<p id="notice" role="status"></p>
+<section id="overview" class="view"><div id="cards" class="cards"></div>
+<div class="split"><article><h2>Verdict distribution</h2><div id="distribution"></div></article><article><h2>Policy findings</h2><div id="categories"></div></article></div>
+<article><div class="section-heading"><h2>Recent audits</h2><a href="#audits">View ledger →</a></div><div id="recent"></div></article></section>
+<section id="audits" class="view" hidden><article><div class="filters"><label>Call ID <input type="search" id="query" placeholder="Search call IDs"></label><label>Verdict <select id="verdict"><option value="">All verdicts</option><option>PASS</option><option>REVIEW</option><option>FAIL</option></select></label></div><div id="ledger"></div><div class="pager"><button id="prev">Previous</button><span id="page"></span><button id="next">Next</button></div></article></section>
+<section id="policies" class="view" hidden><article><h2>Active policy catalog</h2><p id="revision" class="muted"></p><div id="catalog"></div></article></section>
+<section id="benchmarks" class="view" hidden><article><h2>Recorded benchmark runs</h2><p id="environment" class="muted"></p><div id="runs" class="scroll"></div></article></section>
+</main>
+<dialog id="detail"><div class="section-heading"><h2>Audit evidence</h2><button data-close="detail" aria-label="Close details">Close</button></div><div id="evidence"></div></dialog>
+<dialog id="submit"><div class="section-heading"><h2>Submit transcript</h2><button data-close="submit">Close</button></div><p>Paste a synthetic call or upload a JSON array to audit a batch.</p>
+<label>Load an example <select id="sample"><option value="">Choose an example</option></select></label><label>Transcript JSON <textarea id="input" rows="11" spellcheck="false"></textarea></label>
+<label>Upload JSON <input id="file" type="file" accept=".json,application/json"></label><button id="send">Run audit</button><div id="submission-result" role="status"></div></dialog></body></html>
+
