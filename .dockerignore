@@ -1,0 +1,7 @@
+.git
+target
+.local-tools
+runtime
+.idea
+.env
+
