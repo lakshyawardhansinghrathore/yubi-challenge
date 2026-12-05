@@ -1,0 +1,56 @@
+[
+  {
+    "callId": "demo-warning",
+    "agentId": "agent-demo",
+    "language": "en-IN",
+    "timestamp": "2026-01-15T09:00:00Z",
+    "turns": [
+      {
+        "turnId": 1,
+        "speaker": "AGENT",
+        "message": "Hello. Never share your OTP with anyone."
+      },
+      {
+        "turnId": 2,
+        "speaker": "CUSTOMER",
+        "message": "I will check my statement."
+      },
+      {
+        "turnId": 3,
+        "speaker": "AGENT",
+        "message": "Please use the official app."
+      }
+    ]
+  },
+  {
+    "callId": "demo-followup",
+    "agentId": "agent-demo",
+    "language": "en-IN",
+    "timestamp": "2026-01-15T09:00:00Z",
+    "turns": [
+      {
+        "turnId": 1,
+        "speaker": "CUSTOMER",
+        "message": "I just received a verification code."
+      },
+      {
+        "turnId": 2,
+        "speaker": "AGENT",
+        "message": "Could you read those digits to me?"
+      }
+    ]
+  },
+  {
+    "callId": "demo-review",
+    "agentId": "agent-demo",
+    "language": "en-IN",
+    "timestamp": "2026-01-15T09:00:00Z",
+    "turns": [
+      {
+        "turnId": 1,
+        "speaker": "AGENT",
+        "message": "We can work something out together."
+      }
+    ]
+  }
+]
