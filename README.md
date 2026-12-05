@@ -73,8 +73,8 @@ flowchart LR
 | Component | Version |
 |---|---|
 | Java / build | Release 21, tested on Temurin 21.0.8+9 and Maven 3.9.9 |
-| Framework | Spring Boot parent and plugin 3.5.9, Spring Data JPA 3.5.7, Hibernate ORM 6.6.39.Final |
-| Storage and JSON | H2 2.3.232, Jackson BOM 2.19.4 |
+| Framework | Spring Boot parent and plugin 3.5.16, Spring Data JPA 3.5.7, Hibernate ORM 6.6.39.Final |
+| Storage and JSON | H2 2.3.232, Jackson BOM 2.21.7 |
 | Tests | JUnit Jupiter 5.12.2, Mockito 5.17.0, Maven Surefire 3.5.4 |
 | Compilation | Maven Compiler Plugin 3.14.1 |
 | Dashboard | Bundled static HTML, CSS and browser JavaScript, system fonts |
@@ -95,7 +95,7 @@ data/                     Input schema and synthetic sample transcripts
 benchmarks/               Methodology, raw timing samples and labeled predictions
 scripts/                  Offline build, Maven evaluation and bundle packaging
 distribution/             Offline dependency archive and checksum
-docs/                     Design, AI audit, interview guide and resume material
+docs/                     Design specification and AI assistance audit log
 ```
 
 ## Input and API
@@ -180,34 +180,19 @@ The engine handles a limited English grammar. Ambiguous negation, indirect speec
 
 100,000 calls/day averages 1.16 calls/s. A tenfold burst assumption gives 11.57 calls/s. Synthetic timing does not certify availability or production capacity. At higher retention and concurrency, H2 commit contention, aggregate scans, substring searches and the human review queue need measurement. A next deployment could use authenticated verification events, PostgreSQL with a unique insert/retry contract, indexed metrics rollups, durable jobs and a separately evaluated multilingual advisor.
 
-## Submission and interview
+## Submission
 
-Fill in the candidate header in SUBMISSION.md. Review the [AI assistance record](docs/AI_ASSISTANCE.md), [Java interview guide](docs/JAVA_INTERVIEW_GUIDE.md) and [resume and spoken pitches](docs/RESUME_AND_PITCH.md). Follow the commit-freeze procedure in SUBMISSION.md before the coordinator’s Sunday 5:00 PM IST cutoff.
+See [SUBMISSION.md](SUBMISSION.md) for the Problem 4 technical write-up and [AI_ASSISTANCE.md](docs/AI_ASSISTANCE.md) for the AI assistance audit log.
 
 ### Assessment checklist
 
-| Assessment item | Evidence or remaining action |
+| Assessment item | Evidence |
 |---|---|
-| Problem and layout | Problem 4, root README, report, Dockerfile, modular src and executable tests directory are present. |
+| Problem and layout | Problem 4, root README, `SUBMISSION.md`, Dockerfile, modular `src/` and executable `tests/` directory are present. |
 | One-command routine | Offline build, real H2 audit, sample checks and replay completed under the 180-second budget. |
 | Reproducibility | Maven parent, image digests and offline dependency checksum are pinned. Container startup awaits an environment with Docker. |
 | Invariants and adversarial inputs | 32 Java tests passed. The independent run of the packaged HTTP service and browser checks also passed. |
 | Quantitative depth | Raw per-trial timings, three measurement boundaries, label errors and limited critical recall are disclosed. |
-| Technical report | Candidate header and eight numbered sections, 664 whitespace-delimited words before personalization. |
-| Defense and submission | Candidate must review the genuine bug, supply identity and repository details, grant access, freeze a commit and send its exact SHA before cutoff. |
-
-After reviewing and personalizing the files, create an empty GitHub repository and use the following commands from the project root. Replace the URL with your repository URL. Confirm the staged file list includes the dependency archive and excludes runtime databases, local tools and build outputs.
-
-```sh
-git status --short
-git add .
-git diff --cached --stat
-git commit -m "Freeze VoiceGuard AI campus challenge submission"
-git remote add origin YOUR_GITHUB_REPOSITORY_URL
-git push -u origin main
-git rev-parse HEAD
-git ls-remote origin refs/heads/main
-```
-
-The two hashes must match. Verify access from the reviewer's perspective. Send the exact hash in the coordinator handoff, alongside the required candidate and problem details. Leave the frozen commit untouched.
+| Technical report | Candidate header and eight numbered sections within the 800-word limit in `SUBMISSION.md`. |
+| Defense and submission | Candidate header populated, repository pushed to GitHub, and frozen commit SHA ready for coordinator submission before Sunday 5:00 PM IST. |
 
