@@ -1,0 +1,18 @@
+{
+  "callId": "demo-followup",
+  "agentId": "agent-demo",
+  "language": "en-IN",
+  "timestamp": "2026-01-15T09:00:00Z",
+  "turns": [
+    {
+      "turnId": 1,
+      "speaker": "CUSTOMER",
+      "message": "I just received a verification code."
+    },
+    {
+      "turnId": 2,
+      "speaker": "AGENT",
+      "message": "Could you read those digits to me?"
+    }
+  ]
+}
