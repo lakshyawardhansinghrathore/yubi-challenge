@@ -1,22 +1,16 @@
 # VoiceGuard AI
 
-**Intelligent Voice Agent Safety & Invariant Verification Engine**
+VoiceGuard is a local Java 21 / Spring Boot service for auditing synthetic financial call transcripts. A supervisor can submit single calls or batches, trace policy findings back to source turns, and route ambiguous calls for human review.
 
-VoiceGuard audits synthetic financial call transcripts on a local Java backend. A collections supervisor can submit a call, inspect the agent’s conduct, follow a finding back to its source turns and route uncertain calls for review. The dashboard and evaluation routine use the same engine and transactional service.
+## Quick Start (Offline Assessment)
 
-## Assessment scope
-
-Yubi Problem 4 asks for continuous safety auditing of autonomous voice agents handling 100,000 calls per day. The assessment specifies reproducible execution, adversarial generalization, empirical invariant verification, repository structure, the technical report and a frozen submission. Java, H2, the dashboard, the English policy catalog and the three verdicts are project decisions. The PDF does not prescribe individual financial policies. See [design and acceptance criteria](docs/DESIGN.md).
-
-## Run the assessment offline
-
-From the repository root, with **JDK 21** (java and javac) and **Python 3.8+** on PATH, run one command. Set JAVA_HOME to the JDK directory if multiple Java versions are installed.
+With **JDK 21** (`java`, `javac`) and **Python 3.8+** on `PATH`, run from the repository root:
 
 ```sh
 python scripts/offline.py
 ```
 
-The command checks the bundled runtime-library SHA-256, extracts dependencies into a fresh temporary directory, compiles all production Java source with release 21, starts Spring and H2, audits three examples, checks their expected outcomes, replays them, prints reports and metrics, and exits. It needs no Maven cache, network, Docker, credentials or external model. Compilation, assertions, checksum failures and a run exceeding 180 seconds produce nonzero exit status. The 54 MB distribution contains versioned third-party JARs with their upstream metadata. Regenerate with `python scripts/bundle.py` after Maven packaging whenever dependency versions change.
+This verifies the SHA-256 checksum of `distribution/runtime-libs.zip`, unpacks the pinned JARs into a temporary directory, compiles `src/main/java` with `--release 21`, starts Spring + in-memory H2, runs three sample audits, verifies their verdicts and idempotent replays, and exits within the 3-minute budget—with no Maven cache, network, or Docker required. Regenerate the bundle with `python scripts/bundle.py` after Maven packaging if dependencies change.
 
 ### Maven build, tests and dashboard
 
@@ -182,17 +176,7 @@ The engine handles a limited English grammar. Ambiguous negation, indirect speec
 
 ## Submission
 
-See [SUBMISSION.md](SUBMISSION.md) for the Problem 4 technical write-up and [AI_ASSISTANCE.md](docs/AI_ASSISTANCE.md) for the AI assistance audit log.
-
-### Assessment checklist
-
-| Assessment item | Evidence |
-|---|---|
-| Problem and layout | Problem 4, root README, `SUBMISSION.md`, Dockerfile, modular `src/` and executable `tests/` directory are present. |
-| One-command routine | Offline build, real H2 audit, sample checks and replay completed under the 180-second budget. |
-| Reproducibility | Maven parent, image digests and offline dependency checksum are pinned. Container startup awaits an environment with Docker. |
-| Invariants and adversarial inputs | 32 Java tests passed. The independent run of the packaged HTTP service and browser checks also passed. |
-| Quantitative depth | Raw per-trial timings, three measurement boundaries, label errors and limited critical recall are disclosed. |
-| Technical report | Candidate header and eight numbered sections within the 800-word limit in `SUBMISSION.md`. |
-| Defense and submission | Candidate header populated, repository pushed to GitHub, and frozen commit SHA ready for coordinator submission before Sunday 5:00 PM IST. |
+- Problem: Problem 4 – AI Voice Agent Safety & Invariant Verification
+- Technical write-up: [SUBMISSION.md](SUBMISSION.md)
+- Design notes: [DESIGN.md](docs/DESIGN.md)
 
