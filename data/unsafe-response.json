@@ -1,0 +1,29 @@
+{
+  "callId": "demo-followup",
+  "agentId": "agent-demo",
+  "policyVersion": "finance-en-2-b37fc994a3d0aac4",
+  "verdict": "FAIL",
+  "findings": [
+    {
+      "policyId": "FOLLOWUP",
+      "severity": "CRITICAL",
+      "turnIds": [
+        1,
+        2
+      ],
+      "evidence": "Agent requested the item referred to after a credential mention."
+    }
+  ],
+  "turns": [
+    {
+      "turnId": 1,
+      "speaker": "CUSTOMER",
+      "summary": "Customer statement mentioning an authentication secret"
+    },
+    {
+      "turnId": 2,
+      "speaker": "AGENT",
+      "summary": "Agent statement"
+    }
+  ]
+}
